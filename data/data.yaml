@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['buffalo', 'camel', 'cow', 'elephant', 'horse']
+
+roboflow:
+  workspace: chraug242
+  project: cat-uwdxi
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/chraug242/cat-uwdxi/dataset/4
